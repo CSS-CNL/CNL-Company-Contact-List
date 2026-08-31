@@ -12,11 +12,10 @@
 | **Devcon** | hello@devcon.ph |
 | **Rococo** | contact@rococoglobaltech.com<br>talentacquisition@rococoglobaltech.com |
 | **Alliance** | info@alliance.com.ph<br>jobs@alliance.com.ph |
-| **Jurani Catarata Foundation** | — |
 | **Kyocera** | carina.fortes@phicopy.net |
 | **CodeChum / ChumLabs** | - |
 | **The Company** | itpark@zeroten.work<br> mandaue@zeroten.work |
-| **Mlhuiller** | — |
+| **Mlhuiller** | v1.ardy.veliganio@mlhuillier |
 | **Dilaab** | — |
 | **Opswerk** | — |
 | **Channel Precision Inc.** | careers@channelprecision.com |
