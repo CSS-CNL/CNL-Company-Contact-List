@@ -15,7 +15,7 @@
 | **Kyocera** | carina.fortes@phicopy.net |
 | **CodeChum / ChumLabs** | - |
 | **The Company** | itpark@zeroten.work<br> mandaue@zeroten.work |
-| **Mlhuiller** | v1.ardy.veliganio@mlhuillier |
+| **Mlhuiller** | v1.ardy.veliganio@mlhuillier.-com |
 | **Dilaab** | — |
 | **Opswerk** | — |
 | **Channel Precision Inc.** | careers@channelprecision.com |
